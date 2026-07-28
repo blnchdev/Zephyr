@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Zephyr.vcxproj" />
+  <Project Path="Zephyr.vcxproj" Id="ff50c447-dde1-4d40-827b-f735cc5bc667" />
 </Solution>
